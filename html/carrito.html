@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Nombre de la tienda -->
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+            <!-- Enlaces de navegación -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>       
+<!-- BUSCADOR GLOBAL -->
+<form class="buscador"
+      action="catalogo.html"
+      method="get">
+
+    <input type="search"
+           id="buscador-global"
+           name="buscar"
+           placeholder="Buscar consola..."
+           aria-label="Buscar consolas">
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+            <!-- Cuenta y carrito -->
+            <div class="opciones">
+                <a href="login.html">Mi cuenta</a>
+                <a href="carrito.html">Carrito</a>
+            </div>
+        </nav>
+    </header>
+     <section class="titulo-carrito">
+        <h1>Mi carrito</h1>
+        <p>Revisa tus consolas antes de tramitar el pedido.</p>
+    </section>
+<!-- CONTENIDO DEL CARRITO -->
+<section class="contenido-carrito">
+
+    <!-- LISTA DE PRODUCTOS -->
+    <div class="lista-carrito" id="lista-carrito">
+
+        <!-- JavaScript añadirá los productos -->
+
+    </div>
+
+    <!-- RESUMEN DEL PEDIDO -->
+    <aside class="resumen-carrito">
+
+        <h2>Resumen del pedido</h2>
+
+        <div class="resumen-linea">
+            <span>Subtotal:</span>
+            <span id="subtotal-carrito">0,00 €</span>
+        </div>
+
+        <div class="resumen-linea">
+            <span>Envío:</span>
+            <span id="envio-carrito">0,00 €</span>
+        </div>
+
+        <p class="informacion-envio">
+            Envío gratis en pedidos de 100 € o más.
+        </p>
+
+        <hr>
+
+        <div class="total-pedido">
+            <h3>Total del pedido:</h3>
+            <span id="total-carrito">0,00 €</span>
+        </div>
+
+        <button type="button" id="tramitar-pedido">
+            Tramitar pedido
+        </button>
+
+    </aside>
+
+</section>
+<footer>
+        <div class="footer-menu">
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+             <!-- MENU DE NAVEGACION -->
+        <div class="footer-navegacion">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <!-- MENU DE INFORMACION -->
+        <div class="footer-informacion">
+            <h3>Información</h3>
+            <ul>
+                <li><a href="quienesSomos.html">Quiénes somos</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-derechos">
+        <p>© 2026 ConsoleX. Todos los derechos reservados.</p>
+    </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

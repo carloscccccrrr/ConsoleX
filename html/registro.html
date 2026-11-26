@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Nombre de la tienda -->
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+            <!-- Enlaces de navegación -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <!-- BUSCADOR GLOBAL -->
+<form class="buscador"
+      action="catalogo.html"
+      method="get">
+
+    <input type="search"
+           id="buscador-global"
+           name="buscar"
+           placeholder="Buscar consola..."
+           aria-label="Buscar consolas">
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+            <!-- Cuenta y carrito -->
+            <div class="opciones">
+                <a href="login.html">Mi cuenta</a>
+                <a href="carrito.html">Carrito</a>
+            </div>
+        </nav>
+    </header>
+    <!-- SECCION DE REGISTRO -->
+    <section class="seccion-registro">
+
+        <div class="recuadro-registro">
+            <h1>Crear cuenta</h1>
+            <form>
+                <!-- NOMBRE -->
+                <div class="campo-registro">
+                    <label for="nombre">Nombre:</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Introduce tu nombre"
+                        required>
+                </div>
+                <!-- CORREO ELECTRONICO -->
+                <div class="campo-registro">
+                    <label for="correo">Correo electrónico:</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="Introduce tu correo"
+                        required>
+                </div>
+                <!-- CONTRASEÑA -->
+                <div class="campo-registro">
+                    <label for="password">Contraseña:</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Crea una contraseña"
+                        required>
+                </div>
+                <!-- REPETIR CONTRASEÑA -->
+                <div class="campo-registro">
+                    <label for="repetir-password">Repetir contraseña:</label>
+                    <input
+                        type="password"
+                        id="repetir-password"
+                        name="repetir-password"
+                        placeholder="Repite tu contraseña"
+                        required>
+                </div>
+                <!-- BOTON REGISTRAR -->
+                <button type="submit">Registrar</button>
+            </form>
+            <!-- ENLACE A LOGIN -->
+            <div class="enlace-login">
+                <p>¿Ya tienes cuenta?</p>
+                <a href="login.html">Iniciar sesión</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-menu">
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+             <!-- MENU DE NAVEGACION -->
+        <div class="footer-navegacion">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <!-- MENU DE INFORMACION -->
+        <div class="footer-informacion">
+            <h3>Información</h3>
+            <ul>
+                <li><a href="quienesSomos.html">Quiénes somos</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-derechos">
+        <p>© 2026 ConsoleX. Todos los derechos reservados.</p>
+    </div>
+    </footer>
+</body>
+</html>

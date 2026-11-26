@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Nombre de la tienda -->
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+            <!-- Enlaces de navegación -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+           <!-- BUSCADOR GLOBAL -->
+<form class="buscador"
+      action="catalogo.html"
+      method="get">
+
+    <input type="search"
+           id="buscador-global"
+           name="buscar"
+           placeholder="Buscar consola..."
+           aria-label="Buscar consolas">
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+            <!-- Cuenta y carrito -->
+            <div class="opciones">
+                <a href="login.html">Mi cuenta</a>
+                <a href="carrito.html">Carrito</a>
+            </div>
+        </nav>
+    </header> 
+    <main class="pagina-inicio">
+    <!-- PRESENTACIÓN -->
+    <section class="hero-inicio">
+        <div class="hero-texto">
+            <p class="etiqueta-hero">TU TIENDA GAMING</p>
+            <h1>Bienvenido a ConsoleX</h1>
+            <p>
+                Revive la historia del gaming y descubre el futuro.
+                Encuentra las mejores consolas de todas las
+                generaciones en un solo lugar.
+            </p>
+
+            <a href="catalogo.html" class="btn-explorar">
+                Explorar catálogo
+            </a>
+        </div>
+    </section>
+    <!-- CONSOLAS POPULARES -->
+    <section class="consolas-populares">
+        <div class="encabezado-seccion">
+            <div>
+                <p class="etiqueta-seccion">SELECCIÓN CONSOLEX</p>
+                <h2>Consolas populares</h2>
+            </div>
+            <a href="catalogo.html">
+                Ver catálogo completo →
+            </a>
+        </div>
+        <div class="productos-populares">
+            <!-- PLAYSTATION 5 -->
+            <div class="producto"
+                 data-id="ps5"
+                 data-nombre="PlayStation 5"
+                 data-marca="sony"
+                 data-generacion="actual"
+                 data-tipo="sobremesa"
+                 data-precio="549.99">
+                <a href="producto.html?id=ps5"
+                   class="producto-enlace">
+                    <img src="../imagenes/ps5.jpg"
+                         alt="PlayStation 5">
+                    <h3>PlayStation 5</h3>
+                </a>
+                <p>549,99 €</p>
+                <button type="button"
+                        class="btn-carrito"
+                        data-id="ps5">
+                    Añadir al carrito
+                </button>
+            </div>
+            <!-- XBOX SERIES X -->
+            <div class="producto"
+                 data-id="xbox-series-x"
+                 data-nombre="Xbox Series X"
+                 data-marca="microsoft"
+                 data-generacion="actual"
+                 data-tipo="sobremesa"
+                 data-precio="499.99">
+                <a href="producto.html?id=xbox-series-x"
+                   class="producto-enlace">
+
+                    <img src="../imagenes/xbox-series-x.jpg"
+                         alt="Xbox Series X">
+                    <h3>Xbox Series X</h3>
+                </a>
+                <p>499,99 €</p>
+                <button type="button"
+                        class="btn-carrito"
+                        data-id="xbox-series-x">
+                    Añadir al carrito
+                </button>
+            </div>
+            <!-- NINTENDO SWITCH OLED -->
+            <div class="producto"
+                 data-id="switch-oled"
+                 data-nombre="Nintendo Switch OLED"
+                 data-marca="nintendo"
+                 data-generacion="actual"
+                 data-tipo="hibrida"
+                 data-precio="349.99">
+                <a href="producto.html?id=switch-oled"
+                   class="producto-enlace">
+                    <img src="../imagenes/nintendo-switch.jpg"
+                         alt="Nintendo Switch OLED">
+                    <h3>Nintendo Switch OLED</h3>
+                </a>
+                <p>349,99 €</p>
+                <button type="button"
+                        class="btn-carrito"
+                        data-id="switch-oled">
+                    Añadir al carrito
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- VALORACIONES -->
+    <section class="valoraciones">
+        <div class="encabezado-seccion">
+            <div>
+                <p class="etiqueta-seccion">OPINIONES</p>
+                <h2>Valoraciones</h2>
+            </div>
+        </div>
+        <div class="lista-valoraciones">
+            <div class="valoracion">
+                <h3>Carlos Martínez</h3>
+                <p class="estrellas">★★★★★</p>
+                <p>
+                    Excelente tienda. Compré mi PlayStation 5
+                    y llegó en perfectas condiciones.
+                    Muy recomendable.
+                </p>
+            </div>
+            <div class="valoracion">
+                <h3>Laura Fernández</h3>
+                <p class="estrellas">★★★★☆</p>
+                <p>
+                    Muy buenos precios y una gran variedad
+                    de consolas. El pedido llegó rápidamente.
+                </p>
+            </div>
+            <div class="valoracion">
+                <h3>David Rodríguez</h3>
+                <p class="estrellas">★★★★★</p>
+                <p>
+                    Encontré una consola retro que llevaba
+                    años buscando. Muy contento con la compra.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+    <footer>
+        <div class="footer-menu">
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+             <!-- MENU DE NAVEGACION -->
+        <div class="footer-navegacion">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <!-- MENU DE INFORMACION -->
+        <div class="footer-informacion">
+            <h3>Información</h3>
+            <ul>
+                <li><a href="quienesSomos.html">Quiénes somos</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-derechos">
+        <p>© 2026 ConsoleX. Todos los derechos reservados.</p>
+    </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Nombre de la tienda -->
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+            <!-- Enlaces de navegación -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+           <!-- BUSCADOR GLOBAL -->
+<form class="buscador"
+      action="catalogo.html"
+      method="get">
+
+    <input type="search"
+           id="buscador-global"
+           name="buscar"
+           placeholder="Buscar consola..."
+           aria-label="Buscar consolas">
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+            <!-- Cuenta y carrito -->
+            <div class="opciones">
+                <a href="login.html">Mi cuenta</a>
+                <a href="carrito.html">Carrito</a>
+            </div>
+        </nav>
+    </header>
+    <main class="catalogo-pagina">
+    <!-- PANEL DE FILTROS -->
+    <aside class="filtros">
+        <h2>Filtrar consolas</h2>
+        <!-- BUSCAR POR NOMBRE -->
+        <div class="filtro">
+            <label for="nombre">Nombre de la consola:</label>
+            <input type="text" id="nombre" placeholder="Buscar consola...">
+        </div>  
+<!-- FILTRAR POR PRECIO -->
+<div class="filtro">
+    <label>Precio:</label>
+
+    <input type="number"
+           id="precio-min"
+           placeholder="Precio mínimo"
+           min="0">
+
+    <input type="number"
+           id="precio-max"
+           placeholder="Precio máximo"
+           min="0">
+</div>
+        <!-- FILTRAR POR MARCA -->
+        <div class="filtro">
+            <label for="marca">Marca:</label>
+            <select id="marca">
+                <option value="">Todas las marcas</option>
+                <option value="sony">Sony</option>
+                <option value="microsoft">Microsoft</option>
+                <option value="nintendo">Nintendo</option>
+            </select>
+        </div>
+        <!-- FILTRAR POR GENERACION -->
+        <div class="filtro">
+            <label for="generacion">Generación:</label>
+            <select id="generacion">
+                <option value="">Todas las generaciones</option>
+                <option value="actual">Actual</option>
+                <option value="anterior">Anterior</option>
+                <option value="retro">Retro</option>
+            </select>
+        </div>
+        <!-- FILTRAR POR TIPO -->
+        <div class="filtro">
+            <label for="tipo">Tipo de consola:</label>
+            <select id="tipo">
+                <option value="">Todos los tipos</option>
+                <option value="sobremesa">Sobremesa</option>
+                <option value="portatil">Portátil</option>
+                <option value="hibrida">Híbrida</option>
+            </select>
+        </div>
+    </aside>
+    <!-- CATALOGO DE CONSOLAS -->
+    <section class="catalogo">
+        <h2>Nuestro catálogo</h2>
+<!-- CONSOLA 1 -->
+<div class="producto"
+     data-id="ps5"
+     data-nombre="PlayStation 5"
+     data-marca="sony"
+     data-generacion="actual"
+     data-tipo="sobremesa"
+     data-precio="549.99">
+    <a href="producto.html?id=ps5"
+       class="producto-enlace">
+        <img src="../imagenes/ps5.jpg"
+             alt="PlayStation 5">
+        <h3>PlayStation 5</h3>
+    </a>
+    <p>549,99 €</p>
+    <button type="button"
+            class="btn-carrito"
+            data-id="ps5">
+        Añadir al carrito
+    </button>
+</div>
+
+<!-- CONSOLA 2: XBOX SERIES X -->
+<div class="producto"
+     data-id="xbox-series-x"
+     data-nombre="Xbox Series X"
+     data-marca="microsoft"
+     data-generacion="actual"
+     data-tipo="sobremesa"
+     data-precio="499.99">
+
+    <a href="producto.html?id=xbox-series-x"
+       class="producto-enlace">
+
+        <img src="../imagenes/xbox-series-x.jpg"
+             alt="Xbox Series X">
+
+        <h3>Xbox Series X</h3>
+
+    </a>
+
+    <p>499,99 €</p>
+
+    <button type="button"
+            class="btn-carrito"
+            data-id="xbox-series-x">
+        Añadir al carrito
+    </button>
+
+</div>
+
+<!-- CONSOLA 3: NINTENDO SWITCH OLED -->
+<div class="producto"
+     data-id="switch-oled"
+     data-nombre="Nintendo Switch OLED"
+     data-marca="nintendo"
+     data-generacion="actual"
+     data-tipo="hibrida"
+     data-precio="349.99">
+
+    <a href="producto.html?id=switch-oled"
+       class="producto-enlace">
+
+        <img src="../imagenes/nintendo-switch.jpg"
+             alt="Nintendo Switch OLED">
+
+        <h3>Nintendo Switch OLED</h3>
+
+    </a>
+
+    <p>349,99 €</p>
+
+    <button type="button"
+            class="btn-carrito"
+            data-id="switch-oled">
+        Añadir al carrito
+    </button>
+
+</div>
+
+<!-- CONSOLA 4: PLAYSTATION 4 -->
+<div class="producto"
+     data-id="ps4"
+     data-nombre="PlayStation 4"
+     data-marca="sony"
+     data-generacion="anterior"
+     data-tipo="sobremesa"
+     data-precio="249.99">
+
+    <a href="producto.html?id=ps4"
+       class="producto-enlace">
+
+        <img src="../imagenes/ps4.jpg"
+             alt="PlayStation 4">
+
+        <h3>PlayStation 4</h3>
+
+    </a>
+
+    <p>249,99 €</p>
+
+    <button type="button"
+            class="btn-carrito"
+            data-id="ps4">
+        Añadir al carrito
+    </button>
+
+</div>
+
+<!-- CONSOLA 5: XBOX 360 -->
+<div class="producto"
+     data-id="xbox360"
+     data-nombre="Xbox 360"
+     data-marca="microsoft"
+     data-generacion="retro"
+     data-tipo="sobremesa"
+     data-precio="129.99">
+
+    <a href="producto.html?id=xbox360"
+       class="producto-enlace">
+
+        <img src="../imagenes/xbox360.jpg"
+             alt="Xbox 360">
+
+        <h3>Xbox 360</h3>
+
+    </a>
+
+    <p>129,99 €</p>
+
+    <button type="button"
+            class="btn-carrito"
+            data-id="xbox360">
+        Añadir al carrito
+    </button>
+
+</div>
+
+<!-- CONSOLA 6: PLAYSTATION 2 -->
+<div class="producto"
+     data-id="ps2"
+     data-nombre="PlayStation 2"
+     data-marca="sony"
+     data-generacion="retro"
+     data-tipo="sobremesa"
+     data-precio="99.99">
+
+    <a href="producto.html?id=ps2"
+       class="producto-enlace">
+
+        <img src="../imagenes/ps2.jpg"
+             alt="PlayStation 2">
+
+        <h3>PlayStation 2</h3>
+
+    </a>
+
+    <p>99,99 €</p>
+
+    <button type="button"
+            class="btn-carrito"
+            data-id="ps2">
+        Añadir al carrito
+    </button>
+
+</div>
+    </section>
+    </main>
+    <footer>
+        <div class="footer-menu">
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+             <!-- MENU DE NAVEGACION -->
+        <div class="footer-navegacion">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <!-- MENU DE INFORMACION -->
+        <div class="footer-informacion">
+            <h3>Información</h3>
+            <ul>
+                <li><a href="quienesSomos.html">Quiénes somos</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-derechos">
+        <p>© 2026 ConsoleX. Todos los derechos reservados.</p>
+    </div>
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

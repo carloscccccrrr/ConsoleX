@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+    <body>
+        <header>
+        <nav>
+            <!-- Nombre de la tienda -->
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+            <!-- Enlaces de navegación -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+           <!-- BUSCADOR GLOBAL -->
+<form class="buscador"
+      action="catalogo.html"
+      method="get">
+
+    <input type="search"
+           id="buscador-global"
+           name="buscar"
+           placeholder="Buscar consola..."
+           aria-label="Buscar consolas">
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+            <!-- Cuenta y carrito -->
+            <div class="opciones">
+                <a href="login.html">Mi cuenta</a>
+                <a href="carrito.html">Carrito</a>
+            </div>
+        </nav>
+    </header>
+        <section class="titulo-contacto">
+            <h1>Contacto</h1>
+            <p>Estamos aquí para lo que necesites.</p>
+        </section>
+        <!-- INFORMACION DE CONTACTO -->
+        <section class="informacion-contacto">
+            <!-- MAPA DE GOOGLE -->
+            <div class="mapa">
+                <iframe
+                    src="https://maps.google.com/maps?q=Madrid%2C%20Espa%C3%B1a&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <!-- RECUADROS DE INFORMACION -->
+            <div class="datos-contacto">
+                <!-- HORARIO -->
+                <div class="dato">
+                    <h2>Horario</h2>
+                    <p>
+                        Lunes a viernes: 09:00 - 21:00
+                    </p>
+                    <p>
+                        Sábados: 10:00 - 14:00
+                    </p>
+                    <p>
+                        Domingos: Cerrado
+                    </p>
+                </div>
+                <!-- CONTACTO -->
+                <div class="dato">
+                    <h2>Contacto</h2>
+                    <p>
+                        Teléfono: 910 000 000
+                    </p>
+                    <p>
+                        Correo: contacto@consolex.com
+                    </p>
+                </div>
+                <!-- LOCALIZACION -->
+                <div class="dato">
+                    <h2>Localización</h2>
+                    <p>
+                        Calle Gran Vía, 28
+                    </p>
+                    <p>
+                        Madrid, España
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="formulario-contacto">
+            <!-- TEXTO EXPLICATIVO -->
+            <div class="texto-contacto">
+                <h2>No dudes en escribirnos</h2>
+                <p>
+                    ¿Tienes alguna duda sobre nuestras consolas?
+                    ¿Necesitas más información sobre un producto,
+                    su funcionamiento o disponibilidad?
+                </p>
+                <p>
+                    En ConsoleX estaremos encantados de ayudarte.
+                    Rellena el siguiente formulario y nuestro
+                    equipo se pondrá en contacto contigo lo antes
+                    posible.
+                </p>
+            </div>
+            <!-- FORMULARIO -->
+            <div class="formulario">
+                <form>
+                    <div class="campo">
+                        <label for="nombre">Nombre:</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Introduce tu nombre"
+                            required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico:</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="Introduce tu correo electrónico"
+                            required>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Escribe aquí tu mensaje..."
+                            required></textarea>
+                    </div>
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-menu">
+            <div class="logo">
+                <a href="index.html">ConsoleX</a>
+            </div>
+             <!-- MENU DE NAVEGACION -->
+        <div class="footer-navegacion">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <!-- MENU DE INFORMACION -->
+        <div class="footer-informacion">
+            <h3>Información</h3>
+            <ul>
+                <li><a href="quienesSomos.html">Quiénes somos</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-derechos">
+        <p>© 2026 ConsoleX. Todos los derechos reservados.</p>
+    </div>
+    </footer>
+    </body>
+</html>
